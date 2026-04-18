@@ -1,0 +1,124 @@
+## VLA_EXPLICIT_PATTERNS (line 893, 8 regexes)
+- (?i)(?:^|[^a-z0-9])vla(?:[^a-z0-9]|$)
+- (?i)vision[-_ ]language[-_ ]action
+- (?i)\bopenvla\b
+- (?i)\bsmolvla\b
+- (?i)\bspatialvla\b|\bseed[-_ ]?vla\b
+- (?i)\bopenpi\b|\bpi[-_ ]?0\b
+- (?i)\bgr00t\b
+- (?i)\brfm[-_ ]?1\b|\bgato\b
+
+## VLA_ACTION_PATTERNS (line 904, 8 regexes)
+- (?i)\brobot(?:ic|ics)?\b
+- (?i)\bembodied\b
+- (?i)\bmanipulation\b|\bnavigation\b
+- (?i)\baffordance\b
+- (?i)\b(?:robot|action|control|embodied|manipulation|navigation)[-_ ]?policy\b
+- (?i)\baction[-_ ]?model\b|\baction[-_ ]?planning\b|\bdriving[-_ ]?planning\b
+- (?i)\bvision[-_ ]?to[-_ ]?action\b|\bembodied[-_ ]?foundation[-_ ]?model\b
+- (?i)\bmultimodal[-_ ]?(?:for[-_ ]?)?robotics\b
+
+## VL_PATTERNS (line 915, 27 regexes)
+- (?i)\bqwen(?:2(?:\.5)?|3)?[-_]?vl\b
+- (?i)\bqwen(?:2(?:\.5)?)?[-_ ]?omni\b
+- (?i)\binternvl\b
+- (?i)\bmini[-_]?cpm[-_]?v\b
+- (?i)\bllava\b
+- (?i)\bcogvlm\b
+- (?i)\bmolmo\b
+- (?i)\bjanus\b
+- (?i)\bpixtral\b
+- (?i)\bmoondream(?:2)?\b
+- (?i)\bsmolvlm\b|\bovis\b|\baria\b|\bcambrian\b|\bemu3\b|\bqvq\b
+- (?i)\bbunny[-_ ]?v\b
+- (?i)\bpaligemma\b|\bidefics(?:2|3)?\b
+- (?i)\bphi[-_ ]?3[-_ ]?vision\b|\bphi[-_ ]?4[-_ ]?multimodal\b
+- (?i)\bmedgemma\b|\bdeepseek[-_ ]?ocr\b
+- (?i)\bmllama\b|\bllama[-_ ]?3\.?2[-_ ]?vision\b
+- (?i)\bflorence[-_ ]?2\b|\bkosmos[-_ ]?(?:1|2(?:\.5)?)\b|\bfuyu\b
+- (?i)\b(?:open|med|audio)[-_ ]?flamingo\b
+- (?i)\bunified[-_ ]?io(?:[-_ ]?2)?\b|\bpali[-_ ]?3\b
+- (?i)\bdocllm\b|\bmirasol(?:3b)?\b|\bmeta[-_ ]?transformer\b
+- (?i)\bxcomposer\b|\binternlm[-_ ]?xcomposer\b
+- (?i)\bglm[-_ ]?4v\b|\bvila\b|\byi[-_ ]?vl\b
+- (?i)\bimage[-_ ]?to[-_ ]?text\b|\bvisual[-_ ]?question[-_ ]?answering\b
+- (?i)\bdocument[-_ ]?question[-_ ]?answering\b|\bocr\b|\bcaption(?:ing)?\b
+- (?i)\bvision[-_ ]language\b
+- (?i)\bvlm\b
+- (?i)(?:^|[-_/])vl(?:$|[-_/])
+
+## AUDIO_PATTERNS (line 945, 31 regexes)
+- (?i)\baudio\b
+- (?i)\bspeech\b
+- (?i)\bsound\b
+- (?i)\bmusic(?:gen|lm)?\b
+- (?i)\btts\b
+- (?i)\basr\b
+- (?i)\bstt\b
+- (?i)\bwhisper\b
+- (?i)\bqwen2[-_]?audio\b
+- (?i)\bultravox\b
+- (?i)\borpheus\b
+- (?i)\boutetts\b
+- (?i)\bf5[-_]?tts\b
+- (?i)\bfish[-_]?speech\b
+- (?i)\bbark\b
+- (?i)\bparler[-_ ]?tts\b
+- (?i)\bxtts\b
+- (?i)\bcoqui\b
+- (?i)\bspeaker\b
+- (?i)\bdiari[sz]ation\b
+- (?i)\bkeyword[-_ ]?spotting\b
+- (?i)\bsound[-_ ]?event\b
+- (?i)\btagg(?:ing|er)\b
+- (?i)\bseparation\b|\bsource[-_ ]?separation\b
+- (?i)\benhancement\b|\bnoise[-_ ]?suppression\b|\bdenois(?:e|ing)\b
+- (?i)\bvocoder\b
+- (?i)\b(?:audio[-_ ]?)?codec\b|\bencodec\b|\bdac\b|\bmimi\b
+- (?i)\baudio[-_ ]?embedding\b
+- (?i)\baudio[-_ ]?generation\b|\btext[-_ ]?to[-_ ]?audio\b
+- (?i)\baudio[-_ ]?classif(?:ication|ier)\b
+- (?i)\baudio[-_ ]?flamingo\b
+
+## THINKING_PATTERNS (line 979, 16 regexes)
+- (?i)\bdeepseek[-_/ ]?r1\b|\br1[-_/ ]?distill\b
+- (?i)\bqwq\b
+- (?i)\bmathstral\b|\bmetamath\b|\bllemma\b|\bnumina\b
+- (?i)\bsky[-_ ]?t1\b|\bkimi[-_ ]?k1(?:\.5)?\b
+- (?i)\bopen[-_ ]?thinker\b|\bstep[-_ ]?r1\b|\bnemotron[-_ ]?reason(?:ing)?\b
+- (?i)\bfalcon[-_ ]?h1r\b|\bbolmo\b|\bjet[-_ ]?nemotron\b|\bjustrl[-_ ]?nemotron\b
+- (?i)\bphi[-_ ]?4[-_ ]?mini[-_ ]?flash[-_ ]?reasoning\b|\btidar\b|\bmarco[-_ ]?o1\b
+- (?i)\bdeephermes(?:[-_ ]?3(?:[-_ ]?preview)?)?\b|\bbaguettotron\b
+- (?i)\bnanbeige4(?:\.1)?[-_ ]?3b\b|\bgranite[-_ ]?4(?:\.0)?[-_ ]?tiny(?:[-_ ]?preview)?\b
+- (?i)\breason(?:ing|er)?\b
+- (?i)\bthink(?:ing)?\b
+- (?i)\breflect(?:ion|ive)?\b|\bdeliberat(?:e|ion)\b
+- (?i)\bchain[-_ ]?of[-_ ]?thought\b|\bcot\b
+- (?i)\bverifier\b|\bproof\b|\btheorem\b
+- (?i)\baime\b|\bgsm8k\b|\bgpqa\b|\bmath500\b
+- (?i)\blogic\b|\bsolver\b|\bmath\b
+
+## CONVERSATIONAL_PATTERNS (line 999, 7 regexes)
+- (?i)\bchat\b|\bassistant\b|\bchatml\b|\bconversational\b
+- (?i)\bdialog(?:ue)?\b|\broleplay\b
+- (?i)\b(openhermes|nous[-_ ]?hermes|hermes)\b
+- (?i)\bdolphin\b
+- (?i)\bvicuna\b|\balpaca\b|\bairoboros\b|\bzephyr\b
+- (?i)\b(?:open)?orca\b|\bstarling\b|\btulu\b|\baya(?:[-_ ]?expanse)?\b
+- (?i)\bopenchat\b|\bneural[-_ ]?chat\b|\byi[-_ ]?chat\b
+
+## INSTRUCT_PATTERNS (line 1009, 11 regexes)
+- (?i)\binstruct\b
+- (?i)\binstruction[-_ ]?tuned\b|\binstruction[-_ ]?fine[-_ ]?tuned\b
+- (?i)(?:^|[-_/])sft(?:$|[-_/])|\bsupervised[-_ ]?fine[-_ ]?tuning\b
+- (?i)\bdpo\b|\brlaif\b|\bpreference[-_ ]?tuned\b
+- (?i)\bwizard(?:lm)?\b
+- (?i)\bgemma(?:[-_ ]?[23])?[-_ ]?it\b
+- (?i)\bmistral[-_ ]?instruct\b|\bmixtral[-_ ]?instruct\b
+- (?i)\bqwen(?:2(?:\.5)?|3)?[-_ ]?instruct\b
+- (?i)\bllama(?:[-_ ]?3(?:\.1|\.2)?)?[-_ ]?instruct\b
+- (?i)\bphi(?:[-_ ]?[34])?(?:[-_ ]?mini)?[-_ ]?instruct\b
+- (?i)\bsolar[-_ ]?instruct\b
+
+## Inline classifier regexes
+- line 2527: (?i)\brobotics\b  [applied to pipeline_tag for VLA detection]

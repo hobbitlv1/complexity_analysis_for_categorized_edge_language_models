@@ -1,0 +1,84 @@
+## AUDIO_PIPELINES (line 847, 18 values)
+- audio-classification
+- audio-embedding
+- audio-generation
+- audio-separation
+- audio-tagging
+- audio-text-to-text
+- audio-to-audio
+- automatic-speech-recognition
+- keyword-spotting
+- music-generation
+- sound-event-detection
+- speaker-diarization
+- speaker-recognition
+- speaker-verification
+- speech-enhancement
+- text-to-audio
+- text-to-speech
+- voice-activity-detection
+
+## VL_PIPELINES (line 868, 5 values)
+- document-question-answering
+- image-text-to-text
+- image-to-text
+- video-text-to-text
+- visual-question-answering
+
+## VLA_PIPELINES (line 876, 1 values)
+- robotics
+
+## KNOWN_PIPELINE_TAGS (line 2342, 47 values)
+- audio-classification
+- audio-embedding
+- audio-generation
+- audio-separation
+- audio-tagging
+- audio-text-to-text
+- audio-to-audio
+- automatic-speech-recognition
+- conversational
+- depth-estimation
+- document-question-answering
+- feature-extraction
+- fill-mask
+- image-classification
+- image-segmentation
+- image-text-to-text
+- image-to-text
+- keyword-spotting
+- mask-generation
+- music-generation
+- object-detection
+- question-answering
+- reinforcement-learning
+- robotics
+- sentence-similarity
+- sound-event-detection
+- speaker-diarization
+- speaker-recognition
+- speaker-verification
+- speech-enhancement
+- summarization
+- table-question-answering
+- tabular-classification
+- tabular-regression
+- text-classification
+- text-generation
+- text-to-audio
+- text-to-speech
+- text2text-generation
+- time-series-forecasting
+- token-classification
+- translation
+- video-text-to-text
+- visual-question-answering
+- voice-activity-detection
+- zero-shot-classification
+- zero-shot-image-classification
+
+## Tag Prefixes Recognized in tag arrays (lines 2419-2423)
+- pipeline_tag:
+- pipeline:
+- task:
+- task_type:

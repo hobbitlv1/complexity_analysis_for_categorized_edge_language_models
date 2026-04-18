@@ -1,0 +1,515 @@
+## vla (50 terms)
+- vla gguf
+- vision-language-action gguf
+- vision language action gguf
+- vision-to-action gguf
+- vision to action gguf
+- vision action gguf
+- vl action gguf
+- vision-language action gguf
+- vision language policy gguf
+- vision-language policy gguf
+- openvla gguf
+- smolvla gguf
+- spatialvla gguf
+- seed-vla gguf
+- openpi gguf
+- pi0 gguf
+- pi-0 gguf
+- gr00t gguf
+- groot gguf
+- gr00t-n1 gguf
+- rfm-1 gguf
+- gato gguf
+- nitrogen gguf
+- robotics policy gguf
+- robotics control gguf
+- robot action gguf
+- robot control gguf
+- embodied ai gguf
+- embodied agent gguf
+- embodied navigation gguf
+- embodied manipulation gguf
+- robot manipulation gguf
+- manipulation policy gguf
+- control policy gguf
+- robot policy gguf
+- embodied policy gguf
+- action model gguf
+- action policy gguf
+- embodied foundation model gguf
+- multimodal robotics gguf
+- multimodal for robotics gguf
+- vision-to-action model gguf
+- affordance prediction gguf
+- driving planning gguf
+- rt-1 gguf
+- rt1 gguf
+- rt-2 gguf
+- rt2 gguf
+- octo gguf
+- vima gguf
+
+## vl (83 terms)
+- vision-language gguf
+- vision language gguf
+- multimodal gguf
+- multimodal llm gguf
+- multimodal chat gguf
+- visual chat gguf
+- vision llm gguf
+- vlm gguf
+- image-text-to-text gguf
+- visual-question-answering gguf
+- video-text-to-text gguf
+- image-to-text gguf
+- document-question-answering gguf
+- document vqa gguf
+- ocr gguf
+- chart qa gguf
+- image understanding gguf
+- video understanding gguf
+- image caption gguf
+- captioning gguf
+- qwen-vl gguf
+- qwen2-vl gguf
+- qwen2.5-vl gguf
+- qwen3-vl gguf
+- qwen2.5-omni gguf
+- internvl gguf
+- internvl2 gguf
+- internvl2.5 gguf
+- llava gguf
+- llava-next gguf
+- llava-next-video gguf
+- llava-onevision gguf
+- llava-1.6 gguf
+- minicpm-v gguf
+- cogvlm gguf
+- cogvlm2 gguf
+- molmo gguf
+- janus gguf
+- pixtral gguf
+- moondream gguf
+- moondream2 gguf
+- smolvlm gguf
+- ovis gguf
+- aria gguf
+- cambrian gguf
+- bunny-v gguf
+- emu3 gguf
+- qvq gguf
+- deepseek-vl gguf
+- deepseek-vl2 gguf
+- paligemma gguf
+- idefics gguf
+- idefics2 gguf
+- idefics3 gguf
+- phi-3-vision gguf
+- phi3-vision gguf
+- phi-4-multimodal gguf
+- medgemma gguf
+- mllama gguf
+- llama-3.2-vision gguf
+- llama3.2-vision gguf
+- florence-2 gguf
+- deepseek-ocr gguf
+- kosmos-2 gguf
+- kosmos-1 gguf
+- kosmos-2.5 gguf
+- fuyu gguf
+- xcomposer gguf
+- internlm-xcomposer gguf
+- glm-4v gguf
+- vila gguf
+- yi-vl gguf
+- flamingo gguf
+- openflamingo gguf
+- med-flamingo gguf
+- audio flamingo gguf
+- unified-io gguf
+- unified-io 2 gguf
+- pali-3 gguf
+- docllm gguf
+- mirasol gguf
+- meta-transformer gguf
+- maya gguf
+
+## audio (74 terms)
+- audio gguf
+- speech gguf
+- sound gguf
+- music gguf
+- speech-to-text gguf
+- speech to text gguf
+- stt gguf
+- asr gguf
+- transcribe gguf
+- transcription gguf
+- audio classification gguf
+- sound classification gguf
+- audio tagging gguf
+- sound event detection gguf
+- keyword spotting gguf
+- speaker recognition gguf
+- speaker verification gguf
+- speaker diarization gguf
+- speaker embedding gguf
+- audio separation gguf
+- source separation gguf
+- audio enhancement gguf
+- speech enhancement gguf
+- noise suppression gguf
+- denoising gguf
+- vocoder gguf
+- audio codec gguf
+- tts gguf
+- text-to-speech gguf
+- text to speech gguf
+- speech synthesis gguf
+- voice synthesis gguf
+- voice assistant gguf
+- text-to-audio gguf
+- text to audio gguf
+- audio generation gguf
+- music generation gguf
+- whisper gguf
+- whisper-large gguf
+- whisper-large-v3 gguf
+- whisper-large-v3-turbo gguf
+- distil-whisper gguf
+- faster-whisper gguf
+- qwen2-audio gguf
+- qwen2.5-audio gguf
+- qwen-audio gguf
+- ultravox gguf
+- orpheus gguf
+- outetts gguf
+- f5-tts gguf
+- fish-speech gguf
+- bark gguf
+- parler-tts gguf
+- xtts gguf
+- coqui xtts gguf
+- silero gguf
+- vits gguf
+- tacotron gguf
+- musicgen gguf
+- musiclm gguf
+- audioldm gguf
+- stable-audio gguf
+- stable audio gguf
+- riffusion gguf
+- clap gguf
+- encodec gguf
+- dac gguf
+- mimi gguf
+- audio flamingo gguf
+- speech-to-speech gguf
+- speech to speech gguf
+- s2s gguf
+- voice conversion gguf
+- voice-conversion gguf
+
+## thinking (50 terms)
+- thinking gguf
+- reasoning gguf
+- reasoner gguf
+- reasoning model gguf
+- reasoning traces gguf
+- logic gguf
+- math reasoning gguf
+- math solver gguf
+- verifier gguf
+- self-reflection gguf
+- cot gguf
+- chain-of-thought gguf
+- reflection gguf
+- deliberation gguf
+- proof gguf
+- theorem gguf
+- deepseek-r1 gguf
+- deepseek-r1-distill gguf
+- deepseek r1 gguf
+- r1 gguf
+- r1-distill gguf
+- qwq gguf
+- qwen-qwq gguf
+- qwen2.5-math gguf
+- qwen-math gguf
+- mathstral gguf
+- metamath gguf
+- llemma gguf
+- numina gguf
+- sky-t1 gguf
+- kimi-k1.5 gguf
+- open-thinker gguf
+- openthinker gguf
+- step-r1 gguf
+- nemotron reasoning gguf
+- falcon-h1r gguf
+- bolmo gguf
+- jet-nemotron gguf
+- justrl-nemotron gguf
+- phi-4-mini-flash-reasoning gguf
+- tidar gguf
+- marco-o1 gguf
+- deephermes gguf
+- baguettotron gguf
+- nanbeige4.1 gguf
+- granite 4.0 tiny gguf
+- aime gguf
+- gsm8k gguf
+- gpqa gguf
+- math500 gguf
+
+## conversational (25 terms)
+- chat gguf
+- chat model gguf
+- assistant gguf
+- assistant model gguf
+- chatml gguf
+- conversational gguf
+- dialog gguf
+- dialogue gguf
+- roleplay gguf
+- openchat gguf
+- neural-chat gguf
+- yi-chat gguf
+- vicuna gguf
+- zephyr gguf
+- openhermes gguf
+- nous-hermes gguf
+- hermes gguf
+- dolphin gguf
+- alpaca gguf
+- airoboros gguf
+- starling gguf
+- tulu gguf
+- aya gguf
+- orca gguf
+- openorca gguf
+
+## instruct (27 terms)
+- instruct gguf
+- instruction gguf
+- instruction-tuned gguf
+- instruction tuned gguf
+- sft gguf
+- supervised fine-tuning gguf
+- dpo gguf
+- rlaif gguf
+- preference tuned gguf
+- mistral instruct gguf
+- mixtral instruct gguf
+- llama instruct gguf
+- llama-3 instruct gguf
+- llama-3.1 instruct gguf
+- llama-3.2 instruct gguf
+- qwen instruct gguf
+- qwen2 instruct gguf
+- qwen2.5 instruct gguf
+- qwen3 instruct gguf
+- gemma it gguf
+- gemma-2-it gguf
+- gemma-3-it gguf
+- phi instruct gguf
+- phi-3-mini-instruct gguf
+- phi-4-mini-instruct gguf
+- wizardlm gguf
+- solar instruct gguf
+
+## labs (193 terms)
+- 01-ai gguf
+- 360 cn gguf
+- Adept gguf
+- AI Singapore gguf
+- AI21 gguf
+- AIWaves.cn gguf
+- aiXcoder gguf
+- Aleph Alpha gguf
+- Alibaba gguf
+- Allen AI gguf
+- Amazon gguf
+- AMD gguf
+- American Express gguf
+- Anthropic gguf
+- Apple gguf
+- Arc Institute gguf
+- Arcee AI gguf
+- Argonne National Laboratory gguf
+- Asus/TWS gguf
+- AzaleAI gguf
+- BAAI gguf
+- Baichuan gguf
+- Baidu gguf
+- Barcelona Supercomputing Center gguf
+- Berkeley gguf
+- Berkeley/JHU gguf
+- BigScience gguf
+- Bloomberg gguf
+- Boston University gguf
+- BRAIN gguf
+- ByteDance gguf
+- Cambridge gguf
+- Cambridge/LBNL gguf
+- Cambridge/Tencent gguf
+- Cartesia gguf
+- Cerebras gguf
+- Character.ai gguf
+- ChatDB gguf
+- China Telecom Artificial Intelligence Research Institute gguf
+- CMU gguf
+- Cohere gguf
+- Consortium gguf
+- Cornell gguf
+- Coteries gguf
+- Covariant gguf
+- Databricks gguf
+- Deci gguf
+- Deep Cogito gguf
+- DeepL gguf
+- DeepMind gguf
+- DeepSeek-AI gguf
+- EleutherAI gguf
+- ELLIS gguf
+- EPFL gguf
+- ETH Zürich gguf
+- EvolutionaryScale gguf
+- Fast.ai gguf
+- Featherless AI gguf
+- Figure gguf
+- Fireworks gguf
+- Fractal Analytics gguf
+- Fudan University gguf
+- Fujitsu gguf
+- Galileo gguf
+- Generalist gguf
+- Google gguf
+- Google DeepMind gguf
+- H2O.ai gguf
+- Hessian AI/LAION gguf
+- HF gguf
+- HF/ServiceNow gguf
+- Huawei gguf
+- Huawei/Sberbank gguf
+- Hugging Face gguf
+- Hugging Face H4 gguf
+- IBM gguf
+- ICONNAI gguf
+- IDEAS/DeepMind gguf
+- IEIT gguf
+- iFlyTek gguf
+- Inception gguf
+- Inclusion AI gguf
+- InclusionAI gguf
+- Independent gguf
+- Inflection AI gguf
+- International gguf
+- IQuestLab gguf
+- JHU gguf
+- Jina AI gguf
+- JPMorgan gguf
+- KAUST/Shenzhen gguf
+- Kuaishou gguf
+- Kunlun Tech gguf
+- Kwaipilot gguf
+- Kyutai gguf
+- LAION gguf
+- LG gguf
+- LightOn gguf
+- LinkedIn gguf
+- Liquid AI gguf
+- LLM360 gguf
+- LMU gguf
+- Magic gguf
+- MBZUAI gguf
+- Meituan gguf
+- Meta AI gguf
+- Microsoft gguf
+- Microsoft/NVIDIA gguf
+- MiniMax gguf
+- MiroMindAI gguf
+- Mistral gguf
+- Nanbeige gguf
+- MIT gguf
+- Moonshot AI gguf
+- MosaicML gguf
+- Motif-Technologies gguf
+- Nexusflow.ai gguf
+- Nomic gguf
+- Nous Research gguf
+- NTU gguf
+- NVIDIA gguf
+- OpenAI gguf
+- OpenGPT-X gguf
+- OrionStar gguf
+- Perceptron gguf
+- Perplexity gguf
+- PleIAs gguf
+- Prime Intellect gguf
+- Qwen gguf
+- QwenLM gguf
+- Rakuten Group gguf
+- Refact gguf
+- Reka AI gguf
+- Reliance gguf
+- Renmin gguf
+- Rubik's AI gguf
+- Ruliad gguf
+- RWKV gguf
+- Sail gguf
+- Sakana AI gguf
+- Salesforce gguf
+- SambaNova gguf
+- Samsung gguf
+- Sarvam AI gguf
+- Sber gguf
+- SenseTime gguf
+- ServiceNow gguf
+- Shanghai AI Laboratory/CUHK gguf
+- Shanghai AI Laboratory/SenseTime gguf
+- Silo AI gguf
+- Singapore gguf
+- SK Hynix gguf
+- Snowflake AI Research gguf
+- SRIBD/CUHK gguf
+- Stability AI gguf
+- Stanford gguf
+- StepFun gguf
+- SUTD/Independent gguf
+- Tencent gguf
+- TensorOpera gguf
+- ThirdAI gguf
+- TII gguf
+- Tilde AI gguf
+- TNG gguf
+- Together gguf
+- Tsinghua gguf
+- UCSC gguf
+- UI/NVIDIA gguf
+- Unbabel gguf
+- Upstage AI gguf
+- UW gguf
+- UZH gguf
+- Vectara gguf
+- Waymo gguf
+- Wayve gguf
+- Wechat gguf
+- Wenge gguf
+- Windsurf gguf
+- Writer gguf
+- xAI gguf
+- XiaoduoAI gguf
+- Xiaohongshu/RedNote gguf
+- Xiaomi gguf
+- XLANG Lab gguf
+- Yandex gguf
+- Z.AI gguf
+- Zhipu AI (Tsinghua) gguf
+- Zyphra gguf
+- llava-hf gguf
+- ytu-ce-cosmos gguf
+- hfmaster gguf
+- unsloth gguf
+- JackChew gguf
